@@ -2,6 +2,7 @@
 
 mod api;
 mod error;
+mod event;
 mod fetch;
 mod text;
 
