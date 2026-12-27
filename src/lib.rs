@@ -4,6 +4,7 @@ mod api;
 mod error;
 mod event;
 mod fetch;
+mod history;
 mod text;
 
 pub use error::Error;
