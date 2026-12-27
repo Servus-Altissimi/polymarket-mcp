@@ -1,0 +1,8 @@
+//! Polymarket's public read APIs as an MCP server.
+
+mod error;
+mod fetch;
+mod text;
+
+pub use error::Error;
+pub use fetch::{Fetch, Http};
