@@ -1,6 +1,7 @@
 //! Polymarket's public read APIs as an MCP server.
 
 mod api;
+mod bets;
 mod error;
 mod event;
 mod fetch;
