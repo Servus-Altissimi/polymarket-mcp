@@ -6,7 +6,9 @@ mod error;
 mod event;
 mod fetch;
 mod history;
+mod server;
 mod text;
 
 pub use error::Error;
 pub use fetch::{Fetch, Http};
+pub use server::Server;

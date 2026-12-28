@@ -7,6 +7,10 @@ description = "MCP server for reading Polymarket odds, price history and large b
 license = "MIT"
 repository = "https://github.com/Servus-Altissimi/polymarket-mcp"
 
+[[bin]]
+name = "polymarket-mcp"
+path = "src/main.rs"
+
 [dependencies]
 chrono = "0.4.46"
 futures-util = "0.3.34"
