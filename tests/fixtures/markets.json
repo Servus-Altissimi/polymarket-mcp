@@ -1,0 +1,35 @@
+[
+ {
+  "id": "800003",
+  "question": "Harbor lighthouse opens by December 31?",
+  "conditionId": "0x903999323b4c27854dd5eb2c4f13a85f3fe16df4540cdc972cb2758699a40e21",
+  "slug": "harbor-lighthouse-opens-by-december-31",
+  "endDate": "2027-01-01T04:59:00Z",
+  "description": "This market will resolve to \"Yes\" if the harbor lighthouse of Exampleton is open to visitors by the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, \"open\" means that a member of the public can enter the tower with a ticket. Test days and private tours do not count.\n\nThe resolution source will be the notices of the harbor office of Exampleton.",
+  "outcomes": "[\"Yes\", \"No\"]",
+  "outcomePrices": "[\"0.1245\", \"0.8755\"]",
+  "volume": "7855330.332204",
+  "volumeNum": 7855330.332204,
+  "volume24hr": 916877.429356,
+  "liquidityNum": 149613.538845644,
+  "active": true,
+  "closed": false,
+  "groupItemTitle": "December 31",
+  "clobTokenIds": "[\"10425576526724718633702968772631648884010854126827283208658963733290466760155\", \"83038756789407323344208351908561635960527483807928623856547796448524377422724\"]",
+  "bestBid": 0.124,
+  "bestAsk": 0.125,
+  "spread": 0.001,
+  "lastTradePrice": 0.125,
+  "oneHourPriceChange": 0.0025,
+  "oneDayPriceChange": -0.029,
+  "oneWeekPriceChange": -0.006,
+  "oneMonthPriceChange": 0.0595,
+  "events": [
+   {
+    "id": "900001",
+    "slug": "harbor-lighthouse-opens-by",
+    "title": "Harbor lighthouse opens by...?"
+   }
+  ]
+ }
+]

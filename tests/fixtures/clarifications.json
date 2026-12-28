@@ -1,0 +1,11 @@
+[
+ {
+  "id": 1,
+  "content": "This market's rules have been updated for clarity.\n\nA visit during the harbor festival counts if a ticket was sold for it.",
+  "createdAt": "2026-09-25T18:52:36.114766Z",
+  "state": "success",
+  "showInFrontend": true,
+  "eventId": 900001,
+  "marketId": 800003
+ }
+]

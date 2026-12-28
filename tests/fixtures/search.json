@@ -1,0 +1,178 @@
+{
+ "events": [
+  {
+   "id": "900001",
+   "slug": "harbor-lighthouse-opens-by",
+   "title": "Harbor lighthouse opens by...?",
+   "description": "This market will resolve to \"Yes\" if the harbor lighthouse of Exampleton is open to visitors by the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, \"open\" means that a member of the public can enter the tower with a ticket. Test days and private tours do not count.\n\nThe resolution source will be the notices of the harbor office of Exampleton.",
+   "startDate": "2026-01-04T20:08:56.276698Z",
+   "endDate": "2027-01-01T04:59:00Z",
+   "active": true,
+   "closed": false,
+   "volume": 10034435.256647,
+   "volume24hr": 916877.429356,
+   "liquidity": 149613.538845644,
+   "openInterest": 1035536.7794799999,
+   "markets": [
+    {
+     "id": "800001",
+     "question": "Harbor lighthouse opens by January 31?",
+     "conditionId": "0x7331c55565785e090967287c67ff6c650a6dfeeb51f0910d7f8d1e3f5d604fe4",
+     "slug": "harbor-lighthouse-opens-by-january-31",
+     "endDate": "2026-02-01T04:59:00Z",
+     "description": "This market will resolve to \"Yes\" if the harbor lighthouse of Exampleton is open to visitors by January 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, \"open\" means that a member of the public can enter the tower with a ticket. Test days and private tours do not count.\n\nThe resolution source will be the notices of the harbor office of Exampleton.",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "outcomePrices": "[\"0\", \"1\"]",
+     "volume": "534477.448678",
+     "volumeNum": 534477.448678,
+     "active": true,
+     "closed": true,
+     "closedTime": "2026-02-03 07:51:36+00",
+     "umaResolutionStatus": "resolved",
+     "groupItemTitle": "January 31",
+     "clobTokenIds": "[\"12462414484284897291709405984348952701142721456875759056618887468672333823990\", \"39499536238192707888091561020082167829388095140445294116951963067426220505892\"]",
+     "bestAsk": 0.001,
+     "spread": 0.001,
+     "lastTradePrice": 0.001,
+     "oneHourPriceChange": -0.001,
+     "oneWeekPriceChange": -0.005
+    },
+    {
+     "id": "752585",
+     "question": "Harbor lighthouse opens by March 31?",
+     "conditionId": "0x641147a36020eaefe5057a21b9ca8063c42ad755d0451086f6d6d0173a3179db",
+     "slug": "harbor-lighthouse-opens-by-march-31",
+     "endDate": "2026-04-01T03:59:00Z",
+     "description": "This market will resolve to \"Yes\" if the harbor lighthouse of Exampleton is open to visitors by March 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, \"open\" means that a member of the public can enter the tower with a ticket. Test days and private tours do not count.\n\nThe resolution source will be the notices of the harbor office of Exampleton.",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "outcomePrices": "[\"0\", \"1\"]",
+     "volume": "1644627.4757650006",
+     "volumeNum": 1644627.4757650006,
+     "active": true,
+     "closed": true,
+     "closedTime": "2026-04-03 06:49:57+00",
+     "umaResolutionStatus": "resolved",
+     "groupItemTitle": "March 31",
+     "clobTokenIds": "[\"26686177425727794742442268720560701359793183508145172165883898219055817984061\", \"28383259964570946824945049063756738696756612725082945925272408124704462009638\"]",
+     "bestAsk": 0.001,
+     "spread": 0.001,
+     "lastTradePrice": 0.001,
+     "oneDayPriceChange": -0.018,
+     "oneWeekPriceChange": 0.0185,
+     "oneMonthPriceChange": -0.0115
+    },
+    {
+     "id": "800003",
+     "question": "Harbor lighthouse opens by December 31?",
+     "conditionId": "0x903999323b4c27854dd5eb2c4f13a85f3fe16df4540cdc972cb2758699a40e21",
+     "slug": "harbor-lighthouse-opens-by-december-31",
+     "endDate": "2027-01-01T04:59:00Z",
+     "description": "This market will resolve to \"Yes\" if the harbor lighthouse of Exampleton is open to visitors by the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, \"open\" means that a member of the public can enter the tower with a ticket. Test days and private tours do not count.\n\nThe resolution source will be the notices of the harbor office of Exampleton.",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "outcomePrices": "[\"0.1245\", \"0.8755\"]",
+     "volume": "7855330.332204",
+     "volumeNum": 7855330.332204,
+     "volume24hr": 916877.429356,
+     "liquidityNum": 149613.538845644,
+     "active": true,
+     "closed": false,
+     "groupItemTitle": "December 31",
+     "clobTokenIds": "[\"10425576526724718633702968772631648884010854126827283208658963733290466760155\", \"83038756789407323344208351908561635960527483807928623856547796448524377422724\"]",
+     "bestBid": 0.124,
+     "bestAsk": 0.125,
+     "spread": 0.001,
+     "lastTradePrice": 0.125,
+     "oneHourPriceChange": 0.0025,
+     "oneDayPriceChange": -0.029,
+     "oneWeekPriceChange": -0.006,
+     "oneMonthPriceChange": 0.0595
+    }
+   ],
+   "tags": [
+    {
+     "id": "100",
+     "label": "Lighthouse",
+     "slug": "lighthouse"
+    },
+    {
+     "id": "101",
+     "label": "Harbor",
+     "slug": "harbor"
+    },
+    {
+     "id": "102",
+     "label": "Culture",
+     "slug": "culture"
+    }
+   ]
+  },
+  {
+   "id": "900002",
+   "slug": "will-the-lighthouse-sell-10000-tickets-in-2026",
+   "title": "Will the lighthouse sell 10,000 tickets in 2026?",
+   "description": "This market will resolve to \"Yes\" if the harbor lighthouse of Exampleton sells more than 10,000 tickets in 2026, counted on December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, \"open\" means that a member of the public can enter the tower with a ticket. Test days and private tours do not count.\n\nThe resolution source will be the notices of the harbor office of Exampleton.",
+   "startDate": "2026-01-04T20:24:56.946148Z",
+   "endDate": "2027-01-01T04:59:00Z",
+   "active": true,
+   "closed": false,
+   "volume": 6227521.289039,
+   "volume24hr": 618863.993027,
+   "liquidity": 228413.980127682,
+   "openInterest": 1262101.783583,
+   "markets": [
+    {
+     "id": "781362",
+     "question": "Will the lighthouse sell 10,000 tickets in 2026?",
+     "conditionId": "0x9fc7ad8a99213a9cfbe7914851177300004ce3e347cc92c75c3711f3aba681d7",
+     "slug": "will-the-lighthouse-sell-10000-tickets-in-2026",
+     "endDate": "2027-01-01T04:59:00Z",
+     "description": "This market will resolve to \"Yes\" if the harbor lighthouse of Exampleton sells more than 10,000 tickets in 2026, counted on December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, \"open\" means that a member of the public can enter the tower with a ticket. Test days and private tours do not count.\n\nThe resolution source will be the notices of the harbor office of Exampleton.",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "outcomePrices": "[\"0.053\", \"0.947\"]",
+     "volume": "6227521.289039",
+     "volumeNum": 6227521.289039,
+     "volume24hr": 618863.993027,
+     "liquidityNum": 228413.980127682,
+     "active": true,
+     "closed": false,
+     "groupItemTitle": "",
+     "clobTokenIds": "[\"92597203406658493950077139091867239209048715409595474650083517386151992512449\", \"10004126184672412036177481181080424212235414615920736665154354765154036965341\"]",
+     "bestBid": 0.05,
+     "bestAsk": 0.056,
+     "spread": 0.006,
+     "lastTradePrice": 0.056,
+     "oneHourPriceChange": -0.005,
+     "oneDayPriceChange": -0.0575,
+     "oneWeekPriceChange": -0.0005,
+     "oneMonthPriceChange": 0.0305
+    }
+   ],
+   "tags": [
+    {
+     "id": "100",
+     "label": "Ends Dec 31",
+     "slug": "ends-dec-31-2026"
+    },
+    {
+     "id": "101",
+     "label": "Lighthouse",
+     "slug": "lighthouse"
+    },
+    {
+     "id": "102",
+     "label": "Culture",
+     "slug": "culture"
+    },
+    {
+     "id": "103",
+     "label": "Harbor",
+     "slug": "harbor"
+    }
+   ]
+  }
+ ],
+ "pagination": {
+  "hasMore": true,
+  "totalResults": 27
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "data": {
+  "proxy_wallet": "0x0000000000000000000000000000000000000001",
+  "trades": 42,
+  "biggest_win": 310.5,
+  "views": 7,
+  "join_date": 1780300800,
+  "all_time_pnl": {
+   "timestamp": 1798362844,
+   "source_block": 1000,
+   "realized_market_pnl": 37.5,
+   "realized_lp_pnl": 0.0,
+   "realized_combo_pnl": 0.0,
+   "unrealized_pnl": 75.0,
+   "fees_refunded": 0.0,
+   "maker_rebate": 100.0,
+   "taker_rebate": 112.5,
+   "reward_income": 125.0,
+   "yield_income": 0.0,
+   "referral_income": 0.0,
+   "deposits": null,
+   "withdrawals": null,
+   "realized_pnl": 187.5,
+   "wallet_income": 200.0,
+   "position_pnl": -250.4,
+   "settled_pnl": 225.0,
+   "economic_pnl": 237.5,
+   "trade_pnl": 250.0,
+   "sponsored_income": 262.5,
+   "fees": 275.0,
+   "fees_paid": 287.5,
+   "cashflow_net": null,
+   "volume": 312.5,
+   "volume_usdc": 325.0,
+   "trade_count": 99
+  }
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "data": [
+  {
+   "timestamp": 1798279200,
+   "price": 0.154,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798282800,
+   "price": 0.144,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798286400,
+   "price": 0.1715,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798290000,
+   "price": 0.413,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798293600,
+   "price": 0.1905,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798297200,
+   "price": 0.2015,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798300800,
+   "price": 0.185,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798304400,
+   "price": 0.1775,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798308000,
+   "price": 0.175,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798311600,
+   "price": 0.178,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798315200,
+   "price": 0.1835,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798318800,
+   "price": 0.181,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798322400,
+   "price": 0.1785,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798326000,
+   "price": 0.184,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798329600,
+   "price": 0.1605,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798333200,
+   "price": 0.158,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798336800,
+   "price": 0.145,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798340400,
+   "price": 0.161,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798344000,
+   "price": 0.155,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798347600,
+   "price": 0.1545,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798351200,
+   "price": 0.1535,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798354800,
+   "price": 0.1515,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798358400,
+   "price": 0.1315,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798362000,
+   "price": 0.124,
+   "resolution_seconds": 3600
+  },
+  {
+   "timestamp": 1798366709,
+   "price": 0.1245,
+   "resolution_seconds": 0
+  }
+ ],
+ "pagination": {
+  "limit": 10000,
+  "offset": 0,
+  "has_more": false,
+  "next_cursor": null
+ }
+}

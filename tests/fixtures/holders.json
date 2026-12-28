@@ -1,0 +1,104 @@
+{
+ "data": [
+  {
+   "token_id": "10425576526724718633702968772631648884010854126827283208658963733290466760155",
+   "holders": [
+    {
+     "proxy_wallet": "0x0000000000000000000000000000000000000001",
+     "bio": "",
+     "token_id": "10425576526724718633702968772631648884010854126827283208658963733290466760155",
+     "pseudonym": "Some-Pseudonym",
+     "amount": 12000.4,
+     "display_username_public": true,
+     "outcome_index": 0,
+     "name": "bettor",
+     "profile_image": "",
+     "profile_image_optimized": "",
+     "verified": false,
+     "avg_price": 0.25,
+     "entry_cost_usdc": 3000.1,
+     "current_price": 0.1245,
+     "current_value": 1494.0498,
+     "realized_pnl": 0.0,
+     "unrealized_pnl": -1506.0502,
+     "total_pnl": -1506.0502,
+     "icon": ""
+    },
+    {
+     "proxy_wallet": "0x0000000000000000000000000000000000000002",
+     "bio": "",
+     "token_id": "10425576526724718633702968772631648884010854126827283208658963733290466760155",
+     "pseudonym": "Some-Pseudonym",
+     "amount": 8000.0,
+     "display_username_public": true,
+     "outcome_index": 0,
+     "name": "bettor",
+     "profile_image": "",
+     "profile_image_optimized": "",
+     "verified": false,
+     "avg_price": 0.1,
+     "entry_cost_usdc": 800.0,
+     "current_price": 0.1245,
+     "current_value": 996.0,
+     "realized_pnl": 0.0,
+     "unrealized_pnl": 196.0,
+     "total_pnl": 196.0,
+     "icon": ""
+    }
+   ]
+  },
+  {
+   "token_id": "83038756789407323344208351908561635960527483807928623856547796448524377422724",
+   "holders": [
+    {
+     "proxy_wallet": "0x0000000000000000000000000000000000000001",
+     "bio": "",
+     "token_id": "83038756789407323344208351908561635960527483807928623856547796448524377422724",
+     "pseudonym": "Some-Pseudonym",
+     "amount": 12000.4,
+     "display_username_public": true,
+     "outcome_index": 1,
+     "name": "bettor",
+     "profile_image": "",
+     "profile_image_optimized": "",
+     "verified": false,
+     "avg_price": 0.25,
+     "entry_cost_usdc": 3000.1,
+     "current_price": 0.8755,
+     "current_value": 10506.3502,
+     "realized_pnl": 0.0,
+     "unrealized_pnl": 7506.2502,
+     "total_pnl": 7506.2502,
+     "icon": ""
+    },
+    {
+     "proxy_wallet": "0x0000000000000000000000000000000000000002",
+     "bio": "",
+     "token_id": "83038756789407323344208351908561635960527483807928623856547796448524377422724",
+     "pseudonym": "Some-Pseudonym",
+     "amount": 8000.0,
+     "display_username_public": true,
+     "outcome_index": 1,
+     "name": "bettor",
+     "profile_image": "",
+     "profile_image_optimized": "",
+     "verified": false,
+     "avg_price": 0.1,
+     "entry_cost_usdc": 800.0,
+     "current_price": 0.8755,
+     "current_value": 7004.0,
+     "realized_pnl": 0.0,
+     "unrealized_pnl": 6204.0,
+     "total_pnl": 6204.0,
+     "icon": ""
+    }
+   ]
+  }
+ ],
+ "pagination": {
+  "limit": 2,
+  "offset": 0,
+  "has_more": true,
+  "next_cursor": "next"
+ }
+}
