@@ -747,6 +747,7 @@ A wallet holding both outcomes shows under both. An unknown market marks only it
             feed.trades.extend(page.data.into_iter().filter(|t| t.timestamp >= since));
             cursor = page.pagination.and_then(|p| p.next_cursor);
             if cursor.is_none() || oldest.is_none_or(|t| t < since) {
+                feed.covered_from = since;
                 feed.complete = true;
                 return Ok(feed);
             }

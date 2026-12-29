@@ -3,7 +3,7 @@
 
 use std::sync::{Arc, Mutex};
 
-use chrono::Utc;
+use chrono::{DateTime, Utc};
 use polymarket::{Error, Fetch, Server};
 use rmcp::{
     ClientHandler, RoleClient, ServiceExt,
@@ -468,6 +468,22 @@ async fn bets_finds_new_accounts() {
     assert_eq!(fresh["bets"].as_array().unwrap().len(), 1);
     assert_eq!(fresh["bets"][0]["wallet"], "0xnew");
     assert_eq!((fresh["matched"].as_u64(), fresh["accounts_checked"].as_u64()), (Some(3), Some(3)));
+}
+
+#[tokio::test]
+async fn bets_covers_the_window() {
+    let since = Utc::now().timestamp() - DAY;
+    let fake = Fake::new(vec![
+        ("cursor=next", Ok(trades(vec![trade("0xa", "BUY", DECEMBER, 500.0, since + 60)], None))),
+        ("/trades", Ok(trades(vec![trade("0xa", "BUY", DECEMBER, 500.0, since + 7200)], Some("next")))),
+        ("/events/keyset", Ok(EVENTS.to_string())),
+        ("/user-stats", Ok(stats(since - DAY))),
+    ]);
+    let (client, _) = connect(&fake).await;
+    let result = data(&call(&client, "bets", json!({"events": [LIGHTHOUSE]})).await);
+    assert_eq!(result["complete"], true);
+    let covered = DateTime::parse_from_rfc3339(result["covered_from"].as_str().unwrap()).unwrap().timestamp();
+    assert!((since..since + 30).contains(&covered), "{}", result["covered_from"]);
 }
 
 #[tokio::test]
